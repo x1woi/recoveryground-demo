@@ -13,3 +13,5 @@
 项目已搭建识别与评估流程，并在公开装配视频数据上开展实验。我的工作包括组件状态定义、对照实验设计、评价指标与典型误判核对。
 
 [查看一页项目简介（PDF）](RecoveryGround-overview.pdf)
+
+[下载 VTPQ-State 完整汇报（PPTX · 33 页）](VTPQ-State-33-slide-presentation.pptx)
